@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <Container>
       <p>
-        Desenvolvido por DevClub - {yearDate} - Todos os direitos reservados{' '}
+        Desenvolvido por Palloma em DevClub - {yearDate} - Todos os direitos reservados{' '}
       </p>
     </Container>
   );

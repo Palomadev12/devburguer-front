@@ -6,7 +6,7 @@ export const UserProvider = ({ children }) => {
   const [userInfo, setUserInfo] = useState({});
 
   const putUserData = (userInfo) => {
-    setUserInfo(userInfo);
+    setUserInfo(userInfo); ''
     localStorage.setItem('devburger:userData', JSON.stringify(userInfo));
   };
 

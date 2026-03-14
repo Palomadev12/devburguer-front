@@ -4,6 +4,6 @@ import { loadStripe } from '@stripe/stripe-js';
 // const stripePromise = loadStripe('pk_live_51Rtv3j1iChlenDfDbincmYDkZeWpjrptnSYsJcFJbE0hxJKkF8N0EfU7FzYC8yVd2nEDRaSI72WulmcDtcUtNzSy00leApUurp');
 
 // Chave Pública Conta de Teste
-const stripePromise = loadStripe('pk_test_51Rtv3j1iChlenDfDdi2JVbMcArUPhef5Xl03ndeth90Z7XsG2YbZnTTuTrEgb8ErRWS0QAV9K0PA2Ldg39PnGi4i005rNCbwLz');
+const stripePromise = loadStripe('pk_test_51TAhxwAZDD5EBgxVRysLVMwQ57ATFgh029ocrURuvooNnbg20kYOGZA1ilFkUAuR0lpCwDXOM4M7Paa3TYyeBkDk00LtvZmaUu');
 
 export default stripePromise;
